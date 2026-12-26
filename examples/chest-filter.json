@@ -1,0 +1,309 @@
+{
+  "format": "gk2-buildtools-plan",
+  "version": 1,
+  "game": "1.014.4",
+  "mod": "1.4.25",
+  "area": "conveyor",
+  "name": "chest-filter",
+  "pieces": [
+    {
+      "blueprint": "conveyor_chest_t2_place_p",
+      "lattice": true,
+      "rotation": 0,
+      "x": -181,
+      "z": -706,
+      "filters": [
+        {
+          "side": "Right",
+          "item": "wood_2"
+        }
+      ]
+    },
+    {
+      "blueprint": "conveyor_cell_station_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -181,
+      "z": -701
+    },
+    {
+      "blueprint": "conveyor_furnace_t2_place_p",
+      "lattice": true,
+      "rotation": 1,
+      "x": -174,
+      "z": -707,
+      "recipe": "conv_clay_molds"
+    },
+    {
+      "blueprint": "conveyor_furnace_t1_place_p",
+      "lattice": true,
+      "rotation": 3,
+      "x": -177,
+      "z": -707,
+      "recipe": "conv_ingot_iron"
+    },
+    {
+      "blueprint": "conveyor_assemblybench_t2_place_p",
+      "lattice": true,
+      "rotation": 3,
+      "x": -180,
+      "z": -706,
+      "recipe": "conv_wooden_kit_2"
+    },
+    {
+      "blueprint": "conveyor_furnace_t2_place_p",
+      "lattice": true,
+      "rotation": 1,
+      "x": -175,
+      "z": -703,
+      "recipe": "conv_iron_kit_2"
+    },
+    {
+      "blueprint": "conveyor_assemblybench_t3_place_p",
+      "lattice": true,
+      "rotation": 0,
+      "x": -180,
+      "z": -702,
+      "recipe": "conv_box_furniture_2"
+    },
+    {
+      "blueprint": "conveyor_assemblybench_t3_place_p",
+      "lattice": true,
+      "rotation": 0,
+      "x": -180,
+      "z": -699,
+      "recipe": "conv_box_furniture_2"
+    },
+    {
+      "blueprint": "conveyor_splitter_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -177,
+      "z": -699
+    },
+    {
+      "blueprint": "conveyor_splitter_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -177,
+      "z": -702
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -180,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -179,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -178,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -177,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -176,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -175,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -174,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -172,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -180,
+      "z": -706
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -179,
+      "z": -706
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -178,
+      "z": -706
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -177,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -175,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -174,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -173,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -178,
+      "z": -702
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -702
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -177,
+      "z": -701
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -701
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -181,
+      "z": -700
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -177,
+      "z": -700
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -181,
+      "z": -699
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -176,
+      "z": -699
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -175,
+      "z": -699
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -181,
+      "z": -698
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -177,
+      "z": -698
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -181,
+      "z": -697
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -177,
+      "z": -697
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -177,
+      "z": -696
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -176,
+      "z": -696
+    }
+  ]
+}

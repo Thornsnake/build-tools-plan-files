@@ -1,0 +1,605 @@
+{
+  "game": "1.014.4",
+  "recipes": {
+    "conv_box_appliances_1": {
+      "name": "Supply: Appliances I",
+      "output": "box_appliances_1",
+      "inputs": [
+        {"item": "furniture_kit_1", "name": "Furniture Kit I", "count": 4},
+        {"item": "zombie_power", "name": "Zombie Power", "count": 1}
+      ],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_box_appliances_2": {
+      "name": "Supply: Appliances II",
+      "output": "box_appliances_2",
+      "inputs": [
+        {"item": "furniture_kit_2", "name": "Furniture Kit II", "count": 4},
+        {"item": "zombie_mechanism", "name": "Zombie Mechanism", "count": 2}
+      ],
+      "benches": ["conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_box_beer": {
+      "name": "Supply: Beer",
+      "output": "box_beer",
+      "inputs": [{"item": "beer", "name": "Beer", "count": 12}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_building_kit_1": {
+      "name": "Supply: Building materials I",
+      "output": "box_building_kit_1",
+      "inputs": [{"item": "stone_kit_1", "name": "Stone Kit", "count": 1}, {"item": "brick", "name": "Brick", "count": 1}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ],
+      "addOn": "conveyor_assemblybench_hammer",
+      "addOnName": "Assembly bench: Auto-hammer"
+    },
+    "conv_box_building_kit_2": {
+      "name": "Supply: Building materials II",
+      "output": "box_building_kit_2",
+      "inputs": [
+        {"item": "wooden_kit_2", "name": "Wooden Kit II", "count": 4},
+        {"item": "marble_kit", "name": "Marble Kit", "count": 4}
+      ],
+      "benches": ["conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_box_clothes_1": {
+      "name": "Supply: Clothes I",
+      "output": "box_clothes_1",
+      "inputs": [{"item": "fabric_flax", "name": "Fabric", "count": 12}],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_machine",
+      "addOnName": "Assembly bench: Sewing machine"
+    },
+    "conv_box_clothes_2": {
+      "name": "Supply: Clothes II",
+      "output": "box_clothes_2",
+      "inputs": [
+        {"item": "fabric_flax", "name": "Fabric", "count": 16},
+        {"item": "iron_kit_2", "name": "Iron Kit II", "count": 2}
+      ],
+      "benches": ["conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_machine",
+      "addOnName": "Assembly bench: Sewing machine"
+    },
+    "conv_box_cutlery_1": {
+      "name": "Supply: Cutlery I",
+      "output": "box_cutlery_1",
+      "inputs": [{"item": "iron_kit_1", "name": "Iron Kit I", "count": 4}],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_box_cutlery_2": {
+      "name": "Supply: Cutlery II",
+      "output": "box_cutlery_2",
+      "inputs": [{"item": "iron_kit_2", "name": "Iron Kit II", "count": 4}],
+      "benches": ["conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_box_empty": {
+      "name": "Crate",
+      "output": "box_empty",
+      "inputs": [
+        {"item": "wooden_kit_1", "name": "Wooden Kit I", "count": 1},
+        {"item": "iron_kit_1", "name": "Iron Kit I", "count": 1}
+      ],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ]
+    },
+    "conv_box_engineering_mechanism": {
+      "name": "Supply: Engineering Mechanism",
+      "output": "box_engineering_mechanism",
+      "inputs": [
+        {"item": "iron_kit_2", "name": "Iron Kit II", "count": 4},
+        {"item": "zombie_power", "name": "Zombie Power", "count": 2}
+      ],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_turning",
+      "addOnName": "Assembly bench: Lathe"
+    },
+    "conv_box_fabric": {
+      "name": "Supply: Fabric",
+      "output": "box_fabric",
+      "inputs": [{"item": "flax", "name": "Flax", "count": 16}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ],
+      "addOn": "conveyor_assemblybench_wheel",
+      "addOnName": "Assembly bench: Spinning wheel"
+    },
+    "conv_box_flour": {
+      "name": "Supply: Flour Sack",
+      "output": "box_flour",
+      "inputs": [{"item": "wheat", "name": "Wheat", "count": 16}, {"item": "fabric_flax", "name": "Fabric", "count": 2}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_millstone",
+      "addOnName": "Kitchen: Millstone"
+    },
+    "conv_box_furniture_1": {
+      "name": "Supply: Furniture I",
+      "output": "box_furniture_1",
+      "inputs": [
+        {"item": "wooden_kit_1", "name": "Wooden Kit I", "count": 4},
+        {"item": "iron_kit_1", "name": "Iron Kit I", "count": 4}
+      ],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_press",
+      "addOnName": "Assembly bench: Drill press"
+    },
+    "conv_box_furniture_2": {
+      "name": "Supply: Furniture II",
+      "output": "box_furniture_2",
+      "inputs": [
+        {"item": "wooden_kit_2", "name": "Wooden Kit II", "count": 3},
+        {"item": "iron_kit_2", "name": "Iron Kit II", "count": 3}
+      ],
+      "benches": ["conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_press",
+      "addOnName": "Assembly bench: Drill press"
+    },
+    "conv_box_iron_ingot": {
+      "name": "Supply: Iron",
+      "output": "box_iron_ingot",
+      "inputs": [{"item": "ingot_iron", "name": "Iron Ingot", "count": 8}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ]
+    },
+    "conv_box_kitchen_utensils": {
+      "name": "Supply: Kitchen Utensils",
+      "output": "box_kitchen_utensils",
+      "inputs": [
+        {"item": "tableware", "name": "Tableware", "count": 4},
+        {"item": "glass_containers", "name": "Glass Containers", "count": 4}
+      ],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_box_preserves_1_beet": {
+      "name": "Supply: Preserves I",
+      "output": "box_preserves_1",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "beet", "name": "Beet", "count": 12}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_1_cabbage_1": {
+      "name": "Supply: Preserves I",
+      "output": "box_preserves_1",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "cabbage:1", "name": "Cabbage", "count": 10}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_1_cabbage_2": {
+      "name": "Supply: Preserves I",
+      "output": "box_preserves_1",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "cabbage:2", "name": "cabbage:2", "count": 8}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_1_cabbage_3": {
+      "name": "Supply: Preserves I",
+      "output": "box_preserves_1",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "cabbage:3", "name": "cabbage:3", "count": 6}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_1_carrot": {
+      "name": "Supply: Preserves I",
+      "output": "box_preserves_1",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "carrot", "name": "Carrot", "count": 16}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_2_onion_1": {
+      "name": "Supply: Preserves II",
+      "output": "box_preserves_2",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "onion:1", "name": "Onion", "count": 10}
+      ],
+      "benches": ["conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_2_onion_2": {
+      "name": "Supply: Preserves II",
+      "output": "box_preserves_2",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "onion:2", "name": "onion:2", "count": 8}
+      ],
+      "benches": ["conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_2_onion_3": {
+      "name": "Supply: Preserves II",
+      "output": "box_preserves_2",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "onion:3", "name": "onion:3", "count": 6}
+      ],
+      "benches": ["conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_2_pumpkin_1": {
+      "name": "Supply: Preserves II",
+      "output": "box_preserves_2",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "pumpkin:1", "name": "Pumpkin (quality 1)", "count": 4}
+      ],
+      "benches": ["conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_2_pumpkin_2": {
+      "name": "Supply: Preserves II",
+      "output": "box_preserves_2",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "pumpkin:2", "name": "Pumpkin (quality 2)", "count": 3}
+      ],
+      "benches": ["conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_preserves_2_pumpkin_3": {
+      "name": "Supply: Preserves II",
+      "output": "box_preserves_2",
+      "inputs": [
+        {"item": "glass_containers", "name": "Glass Containers", "count": 1},
+        {"item": "pumpkin:3", "name": "Pumpkin (quality 3)", "count": 2}
+      ],
+      "benches": ["conveyor_kitchen_t2_place_p"],
+      "addOn": "conveyor_kitchen_conservat",
+      "addOnName": "Kitchen: Sealing Machine"
+    },
+    "conv_box_tools_iron": {
+      "name": "Supply: Iron Tools",
+      "output": "box_tools_iron",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "iron_kit_1", "name": "Iron Kit I", "count": 4}],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_box_tools_steel": {
+      "name": "Supply: Steel Tools",
+      "output": "box_tools_steel",
+      "inputs": [
+        {"item": "ingot_steel", "name": "Steel Ingot", "count": 4},
+        {"item": "box_empty", "name": "Crate", "count": 1}
+      ],
+      "benches": ["conveyor_furnace_t2_place_p"],
+      "addOn": "conveyor_furnace_bellows",
+      "addOnName": "Smithy: Bellows"
+    },
+    "conv_box_vegetables_beet": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "beet", "name": "Beet", "count": 12}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_cabbage_1": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "cabbage:1", "name": "Cabbage", "count": 10}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_cabbage_2": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "cabbage:2", "name": "cabbage:2", "count": 8}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_cabbage_3": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "cabbage:3", "name": "cabbage:3", "count": 6}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_carrot": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "carrot", "name": "Carrot", "count": 16}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_onion_1": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "onion:1", "name": "Onion", "count": 8}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_onion_2": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "onion:2", "name": "onion:2", "count": 6}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_onion_3": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [{"item": "box_empty", "name": "Crate", "count": 1}, {"item": "onion:3", "name": "onion:3", "count": 4}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_pumpkin_1": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [
+        {"item": "box_empty", "name": "Crate", "count": 1},
+        {"item": "pumpkin:1", "name": "Pumpkin (quality 1)", "count": 3}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_pumpkin_2": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [
+        {"item": "box_empty", "name": "Crate", "count": 1},
+        {"item": "pumpkin:2", "name": "Pumpkin (quality 2)", "count": 2}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vegetables_pumpkin_3": {
+      "name": "Supply: Vegetables",
+      "output": "box_vegetables",
+      "inputs": [
+        {"item": "box_empty", "name": "Crate", "count": 1},
+        {"item": "pumpkin:3", "name": "Pumpkin (quality 3)", "count": 1}
+      ],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vine_1": {
+      "name": "Supply: Wine",
+      "output": "box_vine",
+      "inputs": [{"item": "grape_wine:1", "name": "Wine (quality 1)", "count": 8}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vine_2": {
+      "name": "Supply: Wine",
+      "output": "box_vine",
+      "inputs": [{"item": "grape_wine:2", "name": "Wine (quality 2)", "count": 6}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_box_vine_3": {
+      "name": "Supply: Wine",
+      "output": "box_vine",
+      "inputs": [{"item": "grape_wine:3", "name": "Wine (quality 3)", "count": 4}],
+      "benches": ["conveyor_kitchen_t1_place_p", "conveyor_kitchen_t2_place_p"]
+    },
+    "conv_brick": {
+      "name": "Brick",
+      "output": "brick",
+      "inputs": [{"item": "clay", "name": "Clay", "count": 2}, {"item": "coal", "name": "Coal", "count": 1}],
+      "benches": ["conveyor_furnace_t1_place_p", "conveyor_furnace_t2_place_p"]
+    },
+    "conv_building_kit_1": {
+      "name": "Building Kit I",
+      "output": "building_kit_1",
+      "inputs": [{"item": "stone_kit_1", "name": "Stone Kit", "count": 1}, {"item": "brick", "name": "Brick", "count": 1}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ],
+      "addOn": "conveyor_assemblybench_hammer",
+      "addOnName": "Assembly bench: Auto-hammer"
+    },
+    "conv_building_kit_2": {
+      "name": "Building Kit II",
+      "output": "building_kit_2",
+      "inputs": [
+        {"item": "wooden_kit_2", "name": "Wooden Kit II", "count": 1},
+        {"item": "marble_kit", "name": "Marble Kit", "count": 1}
+      ],
+      "benches": ["conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_clay_molds": {
+      "name": "Clay Molds",
+      "output": "clay_molds",
+      "inputs": [{"item": "clay", "name": "Clay", "count": 2}, {"item": "coal", "name": "Coal", "count": 1}],
+      "benches": ["conveyor_furnace_t2_place_p"]
+    },
+    "conv_engineering_kit": {
+      "name": "Engineering Kit",
+      "output": "engineering_kit",
+      "inputs": [
+        {"item": "ingot_steel", "name": "Steel Ingot", "count": 1},
+        {"item": "clay_molds", "name": "Clay Molds", "count": 2}
+      ],
+      "benches": ["conveyor_furnace_t2_place_p"],
+      "addOn": "conveyor_furnace_bellows",
+      "addOnName": "Smithy: Bellows"
+    },
+    "conv_fabric_flax": {
+      "name": "Fabric",
+      "output": "fabric_flax",
+      "inputs": [{"item": "flax", "name": "Flax", "count": 4}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ],
+      "addOn": "conveyor_assemblybench_wheel",
+      "addOnName": "Assembly bench: Spinning wheel"
+    },
+    "conv_furniture_kit_1": {
+      "name": "Furniture Kit I",
+      "output": "furniture_kit_1",
+      "inputs": [
+        {"item": "wooden_kit_1", "name": "Wooden Kit I", "count": 1},
+        {"item": "iron_kit_1", "name": "Iron Kit I", "count": 1}
+      ],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_press",
+      "addOnName": "Assembly bench: Drill press"
+    },
+    "conv_furniture_kit_2": {
+      "name": "Furniture Kit II",
+      "output": "furniture_kit_2",
+      "inputs": [
+        {"item": "wooden_kit_2", "name": "Wooden Kit II", "count": 1},
+        {"item": "iron_kit_2", "name": "Iron Kit II", "count": 1}
+      ],
+      "benches": ["conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_press",
+      "addOnName": "Assembly bench: Drill press"
+    },
+    "conv_glass": {
+      "name": "Glass",
+      "output": "glass",
+      "inputs": [{"item": "sand", "name": "Sand", "count": 3}, {"item": "coal", "name": "Coal", "count": 1}],
+      "benches": ["conveyor_furnace_t1_place_p", "conveyor_furnace_t2_place_p"]
+    },
+    "conv_glass_containers": {
+      "name": "Glass Containers",
+      "output": "glass_containers",
+      "inputs": [{"item": "sand", "name": "Sand", "count": 2}, {"item": "coal", "name": "Coal", "count": 1}],
+      "benches": ["conveyor_furnace_t1_place_p", "conveyor_furnace_t2_place_p"],
+      "addOn": "conveyor_furnace_bellows",
+      "addOnName": "Smithy: Bellows"
+    },
+    "conv_ingot_iron": {
+      "name": "Iron Ingot",
+      "output": "ingot_iron",
+      "inputs": [{"item": "iron_ore", "name": "Iron Ore", "count": 1}, {"item": "coal", "name": "Coal", "count": 1}],
+      "benches": ["conveyor_furnace_t1_place_p", "conveyor_furnace_t2_place_p"]
+    },
+    "conv_iron_kit_1": {
+      "name": "Iron Kit I",
+      "output": "iron_kit_1",
+      "inputs": [{"item": "ingot_iron", "name": "Iron Ingot", "count": 1}],
+      "benches": ["conveyor_furnace_t1_place_p", "conveyor_furnace_t2_place_p"],
+      "addOn": "conveyor_furnace_hammer",
+      "addOnName": "Smithy: Hammer"
+    },
+    "conv_iron_kit_2": {
+      "name": "Iron Kit II",
+      "output": "iron_kit_2",
+      "inputs": [
+        {"item": "ingot_iron", "name": "Iron Ingot", "count": 1},
+        {"item": "clay_molds", "name": "Clay Molds", "count": 2}
+      ],
+      "benches": ["conveyor_furnace_t2_place_p"],
+      "addOn": "conveyor_furnace_bellows",
+      "addOnName": "Smithy: Bellows"
+    },
+    "conv_lence": {
+      "name": "Lens",
+      "output": "lence",
+      "inputs": [{"item": "sand", "name": "Sand", "count": 3}, {"item": "coal", "name": "Coal", "count": 2}],
+      "benches": ["conveyor_furnace_t2_place_p"],
+      "addOn": "conveyor_furnace_press",
+      "addOnName": "Smithy: Press"
+    },
+    "conv_marble_kit": {
+      "name": "Marble Kit",
+      "output": "marble_kit",
+      "inputs": [{"item": "1h_marble", "name": "Marble", "count": 2}],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_sculpture_kit_1": {
+      "name": "Sculpture Kit I",
+      "output": "sculpture_kit_1",
+      "inputs": [{"item": "1h_stone", "name": "Stone", "count": 2}],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_sculpture_kit_2": {
+      "name": "Sculpture Kit II",
+      "output": "sculpture_kit_2",
+      "inputs": [{"item": "1h_marble", "name": "Marble", "count": 4}],
+      "benches": ["conveyor_assemblybench_t3_place_p"]
+    },
+    "conv_stone_kit_1": {
+      "name": "Stone Kit",
+      "output": "stone_kit_1",
+      "inputs": [{"item": "1h_stone", "name": "Stone", "count": 2}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ]
+    },
+    "conv_tableware": {
+      "name": "Tableware",
+      "output": "tableware",
+      "inputs": [{"item": "clay", "name": "Clay", "count": 2}, {"item": "coal", "name": "Coal", "count": 1}],
+      "benches": ["conveyor_furnace_t1_place_p", "conveyor_furnace_t2_place_p"],
+      "addOn": "conveyor_furnace_bellows",
+      "addOnName": "Smithy: Bellows"
+    },
+    "conv_wooden_kit_1": {
+      "name": "Wooden Kit I",
+      "output": "wooden_kit_1",
+      "inputs": [{"item": "wood", "name": "Log", "count": 1}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ],
+      "addOn": "conveyor_assemblybench_hammer",
+      "addOnName": "Assembly bench: Auto-hammer"
+    },
+    "conv_wooden_kit_1_nails": {
+      "name": "Wooden Kit I",
+      "output": "wooden_kit_1",
+      "inputs": [{"item": "wood", "name": "Log", "count": 1}, {"item": "nails_bronze", "name": "Bronze Nails", "count": 4}],
+      "benches": [
+        "conveyor_assemblybench_t1_place_p",
+        "conveyor_assemblybench_t2_place_p",
+        "conveyor_assemblybench_t3_place_p"
+      ]
+    },
+    "conv_wooden_kit_2": {
+      "name": "Wooden Kit II",
+      "output": "wooden_kit_2",
+      "inputs": [{"item": "wood_2", "name": "Special Wood", "count": 1}],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_press",
+      "addOnName": "Assembly bench: Drill press"
+    },
+    "conv_zombie_mechanism": {
+      "name": "Zombie Mechanism",
+      "output": "zombie_mechanism",
+      "inputs": [
+        {"item": "iron_kit_2", "name": "Iron Kit II", "count": 2},
+        {"item": "zombie_power", "name": "Zombie Power", "count": 1}
+      ],
+      "benches": ["conveyor_assemblybench_t2_place_p", "conveyor_assemblybench_t3_place_p"],
+      "addOn": "conveyor_assemblybench_turning",
+      "addOnName": "Assembly bench: Lathe"
+    },
+    "conv_zombie_power": {
+      "name": "Zombie Power",
+      "output": "zombie_power",
+      "inputs": [{"item": "wheat", "name": "Wheat", "count": 5}],
+      "benches": ["conveyor_bioreactor_place_p"]
+    }
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "game": "1.014.4",
+  "mod": "1.4.25",
+  "pieces": {
+    "conveyor_cell_cp": {
+      "name": "Conveyor Belt",
+      "kind": "belt",
+      "gridStep": 2,
+      "rotations": [
+        {"rotation": 0, "tiles": [[0, 0]], "ports": [{"tile": [0, -1], "side": "Down", "type": "Out"}]},
+        {"rotation": 1, "tiles": [[0, 0]], "ports": [{"tile": [-1, 0], "side": "Left", "type": "Out"}]},
+        {"rotation": 2, "tiles": [[0, 0]], "ports": [{"tile": [0, 1], "side": "Up", "type": "Out"}]},
+        {"rotation": 3, "tiles": [[0, 0]], "ports": [{"tile": [1, 0], "side": "Right", "type": "Out"}]}
+      ]
+    },
+    "conveyor_splitter_cp": {
+      "name": "Conveyor Splitter",
+      "kind": "splitter",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 0]],
+          "ports": [
+            {"tile": [0, 1], "side": "Up", "type": "Out"},
+            {"tile": [-1, 0], "side": "Left", "type": "In"},
+            {"tile": [0, -1], "side": "Down", "type": "Out"},
+            {"tile": [1, 0], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[0, 0]],
+          "ports": [
+            {"tile": [0, 1], "side": "Up", "type": "In"},
+            {"tile": [-1, 0], "side": "Left", "type": "Out"},
+            {"tile": [0, -1], "side": "Down", "type": "In"},
+            {"tile": [1, 0], "side": "Right", "type": "Out"}
+          ]
+        }
+      ]
+    },
+    "conveyor_cell_underground_cp": {
+      "name": "Underground Conveyor",
+      "kind": "underground belt",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, -4], [0, -3], [0, -1], [0, 0]],
+          "builtInBelts": [{"tile": [0, -4], "rotation": 0}],
+          "ports": [{"tile": [0, -5], "side": "Down", "type": "Out"}]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[-4, 0], [-3, 0], [-1, 0], [0, 0]],
+          "builtInBelts": [{"tile": [-4, 0], "rotation": 1}],
+          "ports": [{"tile": [-5, 0], "side": "Left", "type": "Out"}]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[0, 0], [0, 1], [0, 3], [0, 4]],
+          "builtInBelts": [{"tile": [0, 4], "rotation": 2}],
+          "ports": [{"tile": [0, 5], "side": "Up", "type": "Out"}]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[0, 0], [1, 0], [3, 0], [4, 0]],
+          "builtInBelts": [{"tile": [4, 0], "rotation": 3}],
+          "ports": [{"tile": [5, 0], "side": "Right", "type": "Out"}]
+        }
+      ]
+    },
+    "conveyor_cell_station_cp": {
+      "name": "Supply Station",
+      "kind": "station",
+      "gridStep": 2,
+      "rotations": [
+        {"rotation": 0, "tiles": [[0, 0]], "ports": [{"tile": [0, -1], "side": "Down", "type": "In"}]},
+        {"rotation": 1, "tiles": [[0, 0]], "ports": [{"tile": [-1, 0], "side": "Left", "type": "In"}]},
+        {"rotation": 2, "tiles": [[0, 0]], "ports": [{"tile": [0, 1], "side": "Up", "type": "In"}]},
+        {"rotation": 3, "tiles": [[0, 0]], "ports": [{"tile": [1, 0], "side": "Right", "type": "In"}]}
+      ]
+    },
+    "conveyor_chest_t1_place_p": {
+      "name": "Conveyor Chest I",
+      "kind": "chest",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 0]],
+          "ports": [
+            {"tile": [0, -1], "side": "Down", "type": "InOut"},
+            {"tile": [0, 1], "side": "Up", "type": "InOut"},
+            {"tile": [1, 0], "side": "Right", "type": "InOut"},
+            {"tile": [-1, 0], "side": "Left", "type": "InOut"}
+          ]
+        }
+      ]
+    },
+    "conveyor_chest_t2_place_p": {
+      "name": "Conveyor Chest II",
+      "kind": "chest",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 0]],
+          "ports": [
+            {"tile": [0, -1], "side": "Down", "type": "InOut"},
+            {"tile": [0, 1], "side": "Up", "type": "InOut"},
+            {"tile": [1, 0], "side": "Right", "type": "InOut"},
+            {"tile": [-1, 0], "side": "Left", "type": "InOut"}
+          ]
+        }
+      ]
+    },
+    "zombie_carousel_place_p": {
+      "name": "Zombie Carousel",
+      "kind": "power source",
+      "gridStep": 1,
+      "rotations": [
+        {
+          "rotation": -1,
+          "tiles": [[-3, -3], [-3, -2], [-3, -1], [-3, 0], [-3, 1], [-3, 2], [-3, 3], [-2, -3], [-2, -2], [-2, -1], [-2, 0], [-2, 1], [-2, 2], [-2, 3], [-1, -3], [-1, -2], [-1, -1], [-1, 0], [-1, 1], [-1, 2], [-1, 3], [0, -3], [0, -2], [0, -1], [0, 0], [0, 1], [0, 2], [0, 3], [1, -3], [1, -2], [1, -1], [1, 0], [1, 1], [1, 2], [1, 3], [2, -3], [2, -2], [2, -1], [2, 0], [2, 1], [2, 2], [2, 3], [3, -3], [3, -2], [3, -1], [3, 0], [3, 1], [3, 2], [3, 3]],
+          "ports": []
+        }
+      ]
+    },
+    "zombie_carousel_motors_p": {"name": "Zombie Motors", "kind": "other", "gridStep": 1},
+    "conveyor_assemblybench_t1_place_p": {
+      "name": "Assembly bench I",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [-1, 2], "side": "Left", "type": "Out"},
+            {"tile": [3, 2], "side": "Right", "type": "In"},
+            {"tile": [3, 1], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [0, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [0, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [3, 2], "side": "Right", "type": "Out"},
+            {"tile": [-1, 2], "side": "Left", "type": "In"},
+            {"tile": [-1, 1], "side": "Left", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [2, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [2, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        }
+      ]
+    },
+    "conveyor_assemblybench_t2_place_p": {
+      "name": "Assembly bench II",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [-1, 2], "side": "Left", "type": "Out"},
+            {"tile": [3, 2], "side": "Right", "type": "In"},
+            {"tile": [3, 1], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [0, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [0, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [3, 2], "side": "Right", "type": "Out"},
+            {"tile": [-1, 2], "side": "Left", "type": "In"},
+            {"tile": [-1, 1], "side": "Left", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [2, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [2, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        }
+      ]
+    },
+    "conveyor_assemblybench_t3_place_p": {
+      "name": "Assembly bench III",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [-1, 2], "side": "Left", "type": "Out"},
+            {"tile": [3, 2], "side": "Right", "type": "In"},
+            {"tile": [3, 1], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [0, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [0, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [3, 2], "side": "Right", "type": "Out"},
+            {"tile": [-1, 2], "side": "Left", "type": "In"},
+            {"tile": [-1, 1], "side": "Left", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [2, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [2, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        }
+      ]
+    },
+    "conveyor_assemblybench_hammer_p": {"name": "Assembly bench: Auto-hammer", "kind": "add-on", "gridStep": 2},
+    "conveyor_assemblybench_wheel_p": {"name": "Assembly bench: Spinning wheel", "kind": "add-on", "gridStep": 2},
+    "conveyor_assemblybench_press_p": {"name": "Assembly bench: Drill press", "kind": "add-on", "gridStep": 2},
+    "conveyor_assemblybench_machine_p": {"name": "Assembly bench: Sewing machine", "kind": "add-on", "gridStep": 2},
+    "conveyor_assemblybench_turning_p": {"name": "Assembly bench: Lathe", "kind": "add-on", "gridStep": 2},
+    "conveyor_furnace_t1_place_p": {
+      "name": "Smithy I",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [-1, 2], "side": "Left", "type": "Out"},
+            {"tile": [3, 2], "side": "Right", "type": "In"},
+            {"tile": [3, 1], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [0, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [0, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [3, 2], "side": "Right", "type": "Out"},
+            {"tile": [-1, 2], "side": "Left", "type": "In"},
+            {"tile": [-1, 1], "side": "Left", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [2, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [2, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        }
+      ]
+    },
+    "conveyor_furnace_t2_place_p": {
+      "name": "Smithy II",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [-1, 2], "side": "Left", "type": "Out"},
+            {"tile": [3, 2], "side": "Right", "type": "In"},
+            {"tile": [3, 1], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [0, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [0, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "ports": [
+            {"tile": [3, 2], "side": "Right", "type": "Out"},
+            {"tile": [-1, 2], "side": "Left", "type": "In"},
+            {"tile": [-1, 1], "side": "Left", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3]],
+          "builtInBelts": [{"tile": [2, 3], "rotation": 2}],
+          "ports": [
+            {"tile": [2, 4], "side": "Up", "type": "Out"},
+            {"tile": [0, 0], "side": "Down", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "In"}
+          ]
+        }
+      ]
+    },
+    "conveyor_furnace_hammer_p": {"name": "Smithy: Hammer", "kind": "add-on", "gridStep": 2},
+    "conveyor_furnace_bellows_p": {"name": "Smithy: Bellows", "kind": "add-on", "gridStep": 2},
+    "conveyor_furnace_press_p": {"name": "Smithy: Press", "kind": "add-on", "gridStep": 2},
+    "conveyor_furnace_stone_p": {"name": "Smithy: Grindstone", "kind": "add-on", "gridStep": 2},
+    "conveyor_bioreactor_place_p": {
+      "name": "Bioreactor",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": -1,
+          "tiles": [[1, 0], [1, 1], [1, 2], [2, 0], [2, 1], [2, 2]],
+          "ports": [{"tile": [0, 1], "side": "Left", "type": "In"}, {"tile": [3, 1], "side": "Right", "type": "Out"}]
+        }
+      ]
+    },
+    "conveyor_kitchen_t1_place_p": {
+      "name": "Kitchen I",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [0, 2], "side": "Left", "type": "Out"},
+            {"tile": [3, 2], "side": "Right", "type": "In"},
+            {"tile": [3, 1], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [1, 3], "side": "Up", "type": "In"},
+            {"tile": [2, 3], "side": "Up", "type": "In"},
+            {"tile": [1, 0], "side": "Down", "type": "Out"}
+          ]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [3, 2], "side": "Right", "type": "Out"},
+            {"tile": [0, 2], "side": "Left", "type": "In"},
+            {"tile": [0, 1], "side": "Left", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [2, 3], "side": "Up", "type": "In"},
+            {"tile": [1, 3], "side": "Up", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "Out"}
+          ]
+        }
+      ]
+    },
+    "conveyor_kitchen_t2_place_p": {
+      "name": "Kitchen II",
+      "kind": "bench",
+      "gridStep": 2,
+      "rotations": [
+        {
+          "rotation": 0,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [0, 2], "side": "Left", "type": "Out"},
+            {"tile": [3, 2], "side": "Right", "type": "In"},
+            {"tile": [3, 1], "side": "Right", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 1,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [1, 3], "side": "Up", "type": "In"},
+            {"tile": [2, 3], "side": "Up", "type": "In"},
+            {"tile": [1, 0], "side": "Down", "type": "Out"}
+          ]
+        },
+        {
+          "rotation": 2,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [3, 2], "side": "Right", "type": "Out"},
+            {"tile": [0, 2], "side": "Left", "type": "In"},
+            {"tile": [0, 1], "side": "Left", "type": "In"}
+          ]
+        },
+        {
+          "rotation": 3,
+          "tiles": [[1, 1], [1, 2], [2, 1], [2, 2]],
+          "ports": [
+            {"tile": [2, 3], "side": "Up", "type": "In"},
+            {"tile": [1, 3], "side": "Up", "type": "In"},
+            {"tile": [2, 0], "side": "Down", "type": "Out"}
+          ]
+        }
+      ]
+    },
+    "conveyor_kitchen_millstone_p": {"name": "Kitchen: Millstone", "kind": "add-on", "gridStep": 2},
+    "conveyor_kitchen_conservat_p": {"name": "Kitchen: Sealing Machine", "kind": "add-on", "gridStep": 2},
+    "conveyor_kitchen_stove_p": {"name": "Kitchen: Stove", "kind": "add-on", "gridStep": 2},
+    "zombie_conveyor_transporter_station_p": {"name": "Zombie Supply Porter", "kind": "other", "gridStep": 2},
+    "conveyor_lantern_1_p": {"name": "Lantern", "kind": "other", "gridStep": 2}
+  }
+}

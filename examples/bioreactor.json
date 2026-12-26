@@ -1,0 +1,302 @@
+{
+  "format": "gk2-buildtools-plan",
+  "version": 1,
+  "game": "1.014.4",
+  "mod": "1.4.25",
+  "area": "conveyor",
+  "name": "bioreactor",
+  "pieces": [
+    {
+      "blueprint": "conveyor_chest_t2_place_p",
+      "lattice": true,
+      "rotation": 0,
+      "x": -179,
+      "z": -659
+    },
+    {
+      "blueprint": "conveyor_bioreactor_place_p",
+      "lattice": true,
+      "rotation": -1,
+      "x": -185,
+      "z": -664,
+      "recipe": "conv_zombie_power"
+    },
+    {
+      "blueprint": "conveyor_furnace_t2_place_p",
+      "lattice": true,
+      "rotation": 3,
+      "x": -175,
+      "z": -707,
+      "recipe": "conv_clay_molds"
+    },
+    {
+      "blueprint": "conveyor_furnace_t1_place_p",
+      "lattice": true,
+      "rotation": 3,
+      "x": -178,
+      "z": -707,
+      "recipe": "conv_ingot_iron"
+    },
+    {
+      "blueprint": "conveyor_furnace_t2_place_p",
+      "lattice": true,
+      "rotation": 1,
+      "x": -176,
+      "z": -703,
+      "recipe": "conv_iron_kit_2"
+    },
+    {
+      "blueprint": "conveyor_assemblybench_t2_place_p",
+      "lattice": true,
+      "rotation": 1,
+      "x": -178,
+      "z": -663,
+      "recipe": "conv_zombie_mechanism"
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -180,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -179,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -178,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -176,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -175,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -173,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -172,
+      "z": -707
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -174,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -173,
+      "z": -703
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -699
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -698
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -693
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -692
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -687
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -686
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -681
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -680
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -675
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -674
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -669
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -668
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -185,
+      "z": -663
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -182,
+      "z": -663
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -181,
+      "z": -663
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -180,
+      "z": -663
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -179,
+      "z": -663
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -178,
+      "z": -663
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -176,
+      "z": -663
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 1,
+      "x": -178,
+      "z": -659
+    },
+    {
+      "blueprint": "conveyor_cell_underground_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -185,
+      "z": -658
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -185,
+      "z": -657
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -185,
+      "z": -656
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -186,
+      "z": -655
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -185,
+      "z": -655
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "format": "gk2-buildtools-plan",
+  "version": 1,
+  "game": "1.014.4",
+  "mod": "1.4.25",
+  "area": "conveyor",
+  "name": "small",
+  "pieces": [
+    {
+      "blueprint": "conveyor_cell_station_cp",
+      "lattice": true,
+      "rotation": 2,
+      "x": -183,
+      "z": -670
+    },
+    {
+      "blueprint": "conveyor_kitchen_t1_place_p",
+      "lattice": true,
+      "rotation": 2,
+      "x": -186,
+      "z": -671,
+      "recipe": "conv_box_beer"
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -186,
+      "z": -670
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 3,
+      "x": -187,
+      "z": -669
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -186,
+      "z": -669
+    },
+    {
+      "blueprint": "conveyor_cell_cp",
+      "lattice": true,
+      "rotation": 0,
+      "x": -183,
+      "z": -669
+    }
+  ]
+}
